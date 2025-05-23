@@ -1,0 +1,10 @@
+{
+  "displayName": "CA-GSA01 - Require Compliant Network (Global Secure Access) for M365 & ERP",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": { "includeUsers": ["All"], "excludeGroups": ["BreakGlass-Admins"] },
+    "applications": { "includeApplications": ["Office365"] },
+    "locations": { "includeLocations": ["All"], "excludeLocations": ["AllCompliantNetworkLocations"] }
+  },
+  "grantControls": { "operator": "OR", "builtInControls": ["block"] }
+}
